@@ -1,0 +1,52 @@
+{
+  "name": "@local/blender-preview",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Right-sidebar preview for Blender-exported 3D models.",
+  "license": "MIT",
+  "engines": {
+    "dsh": "^0.4.0-rc.2"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "THIRD_PARTY_NOTICES.md",
+    "src",
+    "scripts",
+    "licenses",
+    "build.mjs"
+  ],
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.5",
+    "plugblend": "1.1.0",
+    "react": "19.3.1",
+    "three": "0.180.0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-sidebar-right",
+        "@deepseek-ai/dsh-client-connection"
+      ]
+    }
+  }
+}
