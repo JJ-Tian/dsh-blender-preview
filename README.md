@@ -5,8 +5,10 @@ A DeepSeek Harness Client UI bundle that adds a **3D model** tab to the right si
 ## Install
 
 1. Open **Plugins** in DeepSeek Harness.
-2. Choose **Add plugin** and select this directory: `/Users/doudou/Downloads/dsh-blender-preview`.
+2. Choose **Add plugin** and select this repository or a local checkout of it.
 3. Open a Session, then open the right sidebar and choose **Blender model preview** from its guide.
+
+The source repository is <https://github.com/JJ-Tian/dsh-blender-preview>.
 
 ## Use
 
