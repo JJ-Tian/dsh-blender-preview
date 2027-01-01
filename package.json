@@ -1,10 +1,14 @@
 {
   "name": "@local/blender-preview",
   "version": "1.0.0",
-  "private": true,
   "type": "module",
   "description": "Right-sidebar preview for Blender-exported 3D models.",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JJ-Tian/dsh-blender-preview.git"
+  },
+  "homepage": "https://github.com/JJ-Tian/dsh-blender-preview",
   "engines": {
     "dsh": "^0.4.0-rc.2"
   },
