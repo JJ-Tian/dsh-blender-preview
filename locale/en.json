@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Blender model preview",
+    "description": "Adds a right-sidebar 3D preview with direct .blend parsing, common Blender export formats, and optional local Blender conversion for additional formats. Files are processed locally."
+  }
+}
