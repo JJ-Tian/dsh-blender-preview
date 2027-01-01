@@ -1,0 +1,3 @@
+- insert:
+    - id: blender-preview
+      name: '@local/blender-preview'
